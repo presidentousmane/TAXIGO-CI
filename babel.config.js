@@ -1,0 +1,23 @@
+module.exports = function(api) {
+  api.cache(true);
+  return {
+    presets: ['babel-preset-expo'],
+    plugins: [
+      'expo-router/babel',
+      [
+        'module-resolver',
+        {
+          root: ['./'],
+          extensions: ['.js', '.jsx', '.ts', '.tsx'],
+          alias: {
+            '@': './',
+            '@components': './components',
+            '@assets': './assets',
+            '@constants': './constants',
+            '@screens': './app'
+          }
+        }
+      ]
+    ]
+  };
+};

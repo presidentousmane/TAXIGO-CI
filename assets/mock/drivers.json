@@ -1,0 +1,6 @@
+[
+  {"id":"d1","name":"Jean Kouadio","rating":4.8,"eta":5,"vehicle":"Toyota Yaris - Éco","lat":5.345, "lng":-4.024},
+  {"id":"d2","name":"Aïcha Traoré","rating":4.9,"eta":3,"vehicle":"Hyundai i10 - Éco","lat":5.343, "lng":-4.02},
+  {"id":"d3","name":"Mamadou Diabaté","rating":4.7,"eta":8,"vehicle":"Kia Rio - Confort","lat":5.348, "lng":-4.03},
+  {"id":"d4","name":"Koffi N'Guessan","rating":4.6,"eta":6,"vehicle":"Toyota Avanza - XL","lat":5.35, "lng":-4.028}
+]
